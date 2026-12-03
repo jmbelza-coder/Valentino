@@ -1,1 +1,53 @@
+# Project EcoSort: Small Actions, Cleaner Communities
 
+## About the Project
+
+Project EcoSort is a community-focused program designed to help residents practice proper waste segregation, check waste collection schedules, and monitor their disposal accuracy. It aims to promote responsible waste management and encourage cleaner, more organized communities through simple and accessible features.
+
+## Objectives
+
+- To raise awareness about proper waste segregation.
+- To make waste segregation a part of everyday life.
+- To help waste processing facilities manage and sort waste more efficiently.
+- To encourage responsible waste management within the community.
+- To provide residents with organized waste collection schedules.
+- To allow residents to monitor and improve their waste segregation accuracy.
+
+## Planned Features
+
+### 1. Waste Sorting Guide
+
+Provides information on how to properly segregate different types of waste. It helps residents identify which category their waste belongs to, such as biodegradable, recyclable, residual, and special waste.
+
+**Purpose:** To educate residents about proper waste segregation and reduce incorrect waste disposal.
+
+### 2. Waste Collection Schedules
+
+Provides information about designated collection days for different types of waste. This allows residents to know when to put out their biodegradable, recyclable, residual, and other waste.
+
+**Purpose:** To help residents maintain a consistent waste disposal routine and prevent missed collections.
+
+### 3. Waste Disposal Records
+
+Allows residents to record and monitor their waste disposal activities. Users can input the type of waste, its quantity, and the date of disposal.
+
+**Purpose:** To help residents monitor their waste management habits and become more responsible in disposing of waste.
+
+### 4. Waste Disposal Accuracy
+
+Tracks how accurately residents segregate their waste based on their recorded disposal activities. The program calculates an accuracy percentage by comparing correctly sorted waste with the total amount of recorded waste.
+
+**Purpose:** To help residents evaluate their segregation habits, identify mistakes, and improve their waste management practices.
+
+## Examples of Features
+
+| Feature | Example |
+|---|---|
+| Waste Sorting Guide | Identifies fruit peels as biodegradable waste. |
+| Collection Schedules | Informs residents that biodegradable waste is collected every Monday. |
+| Disposal Records | Records that a resident disposed of 2 kg of biodegradable waste. |
+| Disposal Accuracy | Shows that a resident correctly sorted 9 out of 10 recorded items, resulting in 90% accuracy. |
+
+## Expected Outcome
+
+Project EcoSort aims to promote proper waste segregation, improve residents' disposal habits, and encourage a cleaner and more responsible community. Through its planned features, residents can become more aware of their waste management practices and contribute to a healthier environment.
