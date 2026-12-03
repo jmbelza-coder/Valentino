@@ -38,7 +38,6 @@ The program is expected to:
 ## Project Documentation
 For the complete project proposal, including the problem statement, objectives, planned features, wireframe, and task schedule, see:
 
-- [Project Proposal](https://docs.google.com/document/d/1LLPEJgGH7QWexjDxLgG2qtHU-8S67x-5Eqn6uoWX-zI/edit?tab=t.0)
 - [Wireframing](https://www.canva.com/design/DAHcRnK9Y4Y/b9bkXVmOoMNasq3QS4wnTA/edit)
 - [Program Flow](https://www.canva.com/design/DAHcRrMv3Es/oIJ3CeBcD5BGgUa4RWD8CQ/edit)
 
